@@ -93,7 +93,7 @@ AlienVault OTX, SOC Radar, MITRE ATT\&CK, Microsoft Sentinel, Microsoft Defender
 | 08-phishing-simulation | Lab-based phishing campaign and metrics | [View Repo](#) |
 | 09-phishing-email-forensics | Email header and domain analysis toolkit | [View Repo](#) |
 | 10-linux-permissions-audit | Identifying world-writable and SUID files | [View Repo](#) |
-| 11-Threat-Modeling | Threat Dragon and Windows Threat Modeling Tool | [View Repo](#) |
+| 11-Threat-Modeling | Threat Dragon and Windows Threat Modeling Tool | [View Repo](https://github.com/Nasir-CY/student-login-portal-threat-model/blob/main/README.md) |
 | 12-malware-analysis | Static and dynamic malware triage | [View Repo](#) |
 |
 
