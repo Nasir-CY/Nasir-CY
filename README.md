@@ -87,15 +87,16 @@ AlienVault OTX, SOC Radar, MITRE ATT\&CK, Microsoft Sentinel, Microsoft Defender
 | 03-AWS-IAM & Cloud Security | Configuration and hardening Cloud console in AWS | [View Repo](https://github.com/Nasir-CY/AWS-IAM-CLOUD-SECURITY/blob/main/README.md) |
 | 04-security-policy-dev | Crafting AUP, password, ACL policies AND MORE | [View Repo](https://github.com/Nasir-CY/SECURITY-POLICY-DEVELOPMENT-Using-ISO-27001-SANS-Institute-Templates/blob/main/README.md) |
 | 05-vulnerability-assessment | Network and web-app scanning with Nessus and Nmap | [View Repo](https://github.com/Nasir-CY/Nessus-Network-Vulnerability-Management) |
-| 06-risk-assessment | CIA impact mapping and risk matrix | [View Repo](#) |
-| 07-mitre-threat-hunt | ATT&CK-aligned threat hunting scripts | [View Repo](#) |
-08- SIEM | Splunk event monitoring & detection|
-| 08-phishing-simulation | Lab-based phishing campaign and metrics | [View Repo](#) |
-| 09-phishing-email-forensics | Email header and domain analysis toolkit | [View Repo](#) |
-| 10-linux-permissions-audit | Identifying world-writable and SUID files | [View Repo](#) |
-| 11-Threat-Modeling | Threat Dragon and Windows Threat Modeling Tool | [View Repo](https://github.com/Nasir-CY/student-login-portal-threat-model/blob/main/README.md) |
-| 12-TPRM-Process | Vendor's Third-Party-Risk-Management | [View Repo](https://github.com/Nasir-CY/Third-Party-Vendor-Security-Risk-Assessments/blob/main/README.md) |
-| 13-malware-analysis | Static and dynamic malware triage | [View Repo](#) |
+| 06-Enterprise vulnerability-Management | Vulnerability managenet using Qualys | [View Repo](https://github.com/Nasir-CY/Enterprise-Vulnerability-Management-Using-Qualys-VMDR/blob/main/README.md) |
+| 07-risk-assessment | CIA impact mapping and risk matrix | [View Repo](#) |
+| 08-mitre-threat-hunt | ATT&CK-aligned threat hunting scripts | [View Repo](#) |
+| 09- SIEM | Splunk event monitoring & detection|
+| 10-phishing-simulation | Lab-based phishing campaign and metrics | [View Repo](#) |
+| 11-phishing-email-forensics | Email header and domain analysis toolkit | [View Repo](#) |
+| 12-linux-permissions-audit | Identifying world-writable and SUID files | [View Repo](#) |
+| 13-Threat-Modeling | Threat Dragon and Windows Threat Modeling Tool | [View Repo](https://github.com/Nasir-CY/student-login-portal-threat-model/blob/main/README.md) |
+| 14-TPRM-Process | Vendor's Third-Party-Risk-Management | [View Repo](https://github.com/Nasir-CY/Third-Party-Vendor-Security-Risk-Assessments/blob/main/README.md) |
+| 15-malware-analysis | Static and dynamic malware triage | [View Repo](#) |
 |
 
 ## Evidence and documentation standards
